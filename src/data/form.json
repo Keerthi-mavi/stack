@@ -1,0 +1,67 @@
+{
+    "elements": [
+        {
+            "fieldName": "Name",
+            "inputType": "text",
+            "placeholder": "",
+            "required": true
+        },
+        {
+            "fieldName": "Email",
+            "inputType": "email",
+            "placeholder": "",
+            "required": true
+        },
+        {
+            "fieldName": "Choose the input type",
+            "inputType": "dropdown",
+            "values":[
+                "Date",
+                "Radio Button",
+                "Range",
+                "File"
+            ],
+            "placeholder": "",
+            "required": true
+        },
+        {
+            "fieldName": "Start Date",
+            "parentField":"Date",
+            "inputType": "date",
+            "placeholder": "",
+            "required": true
+        },
+        {
+            "fieldName": "End Date",
+            "parentField":"Date",
+            "inputType": "date",
+            "placeholder": "",
+            "required": true
+        },
+        {
+            "fieldName": "Radio Button",
+            "parentField":"Radio Button",
+            "inputType": "radio",
+            "values":[
+                "Option1",
+                "Option2"
+            ],
+            "placeholder": "",
+            "required": true
+        },
+        {
+            "fieldName": "Range",
+            "parentField":"Range",
+            "inputType": "range",
+            "placeholder": "",
+            "required": true
+        },
+        {
+            "fieldName": "Upload File",
+            "parentField":"File",
+            "inputType": "file",
+            "placeholder": "",
+            "required": true
+        }
+    ]
+}
